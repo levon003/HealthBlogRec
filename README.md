@@ -7,6 +7,21 @@ HealthBlogRec is a recommendation system for peer health blogs.
 
 ![Recommender system overview](/figures/rec_system_overview.png)
 
+## Documentation
+
+In-depth developer documentation lives in [`docs/`](docs/) — a diagram-heavy
+guided tour of how the system fits together, written for someone reading the
+[paper](https://arxiv.org/abs/2209.04973) and the source side by side. Because
+this is research code from 2021, the docs also include candid **🕰️ Modern take**
+notes flagging where current practice would steer you differently.
+
+ - [`docs/README.md`](docs/README.md) — start here: orientation and reading order
+ - [`docs/glossary.md`](docs/glossary.md) — the project's vocabulary (*USP*, *initiation*, *eligible*/*existing*/*active*, *triple*, *coverage*)
+ - [`docs/architecture.md`](docs/architecture.md) — the whole system on one page, plus entry points and the experiment loop
+ - [`docs/data-pipeline.md`](docs/data-pipeline.md) — the streaming history-replay that generates training triples and test contexts
+ - [`docs/modeling.md`](docs/modeling.md) — the feature vector, model zoo, training loop, baselines, and offline evaluation
+ - [`docs/modernization.md`](docs/modernization.md) — consolidated "what would you do today?" notes
+
 ## Citation and project history
 
 If any portion of this project is useful to you, please cite the following paper: 
